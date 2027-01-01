@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cosa rovina una cena?</title>
+<meta name="description" content="Una guida ai ristoranti di Verona e della costa veneta, letta attraverso le recensioni negative.">
+<style>
+/* Un tavolo di trattoria: tovaglia a quadri, menu, tovaglietta e scontrino. I colori non cambiano con il tema. */
+:root {
+  color-scheme: light;
+  --carta: #fff; --inchiostro: #1b2a23; --secondo: #51625a; --verde: #0e4a33; --rosso: #b1142c; --riga: #c9d3cd;
+  font: 1.125rem/1.5 Candara, Optima, "Gill Sans Nova", "Trebuchet MS", sans-serif;
+  font-variant-numeric: lining-nums tabular-nums;
+}
+*, *::before, *::after { box-sizing: border-box; }
+body {
+  margin: 0; color: var(--inchiostro); background:
+    linear-gradient(90deg, #c4183399 50%, #0000 50%) 0 0 / 60px 60px,
+    linear-gradient(#c4183399 50%, #0000 50%) 0 0 / 60px 60px, #fff;
+}
+h1, h2, h3, p, ul, ol, dl, dd { margin: 0; padding: 0; }
+ul, ol { list-style: none; }
+h1, h2 { color: var(--verde); line-height: 1.08; text-wrap: balance; }
+h1 { font-size: clamp(2.7rem, 7.5vw, 5rem); letter-spacing: -.02em; }
+h2 { font-size: 1.85rem; }
+h3 { font-size: 1rem; font-weight: 400; color: var(--secondo); }
+main { max-width: 66rem; margin-inline: auto; padding: 3.5rem 1.5rem; display: grid; gap: 3rem; }
+.avviso { padding: .7rem 1.5rem; background: #ffd84d; color: #221900; }
+.foglio { background: var(--carta); padding: 3rem; box-shadow: 0 2px 3px #0003, 0 14px 30px #0003; }
+
+/* Il menu, piegato a metà */
+.menu { position: relative; padding: 3.75rem 4.5rem 4rem; }
+.menu header { display: grid; gap: 1rem; justify-items: center; text-align: center; }
+.menu header p { max-width: 40rem; }
+.menu .apertura { font-size: clamp(1.3rem, 2.6vw, 1.65rem); line-height: 1.3; }
+.legenda { margin: 2.5rem auto 3rem; padding-block: .9rem; border-block: 1px solid var(--verde); max-width: 52rem; text-align: center; }
+.legenda strong { color: var(--rosso); }
+.portate { columns: 2; column-gap: 6rem; }
+.portate section { break-inside: avoid; padding-bottom: 2.25rem; }
+.portate h2 { padding-bottom: .5rem; }
+.portate li { display: flex; align-items: baseline; font-size: 1.25rem; line-height: 1.75; }
+.portate li::before { content: ""; order: 1; flex: 1; margin-inline: .5rem; border-bottom: 2px dotted var(--secondo); }
+.portate b { order: 2; font-weight: 400; }
+.portate .caro b { color: var(--rosso); font-weight: 700; }
+
+/* La tovaglietta */
+.tovaglietta { display: grid; grid-template-columns: 1.25fr 1fr; gap: 4rem; border: 10px solid var(--verde); }
+.tovaglietta section { display: grid; grid-template-rows: auto auto auto 1fr; gap: .8rem; }
+.tovaglietta h3 { padding-top: .6rem; }
+.tempi { display: grid; grid-template-columns: repeat(8, 1fr); gap: 5px; height: 21rem; grid-auto-rows: 100%; padding-top: 1.8rem; }
+.tempi li { display: grid; grid-template-rows: minmax(0, 1fr) 3rem; }
+.tempi b { align-self: end; background: var(--rosso); position: relative; font-weight: 400; }
+.tempi b span { position: absolute; inset: auto 0 100%; text-align: center; font-size: 1.3rem; }
+.tempi li > span { text-align: center; line-height: 1.15; padding-top: .4rem; }
+.piatti { display: grid; gap: .55rem; align-content: space-between; }
+.piatti li { display: grid; grid-template-columns: 4.1rem 2.6rem 1fr; align-items: center; gap: 1rem; }
+.piatti i {
+  aspect-ratio: 1; border-radius: 50%; border: 7px solid #fff; outline: 1px solid var(--secondo);
+  background: conic-gradient(var(--rosso) var(--q), #e4ebe7 0);
+}
+.piatti b { font-weight: 400; font-size: 1.7rem; text-align: right; }
+
+/* Tabella, consigli e scontrino */
+.due { display: grid; grid-template-columns: minmax(0, 1fr) 20rem; gap: 3rem; align-items: start; }
+.due h2 { padding-bottom: .8rem; }
+table { width: 100%; border-collapse: collapse; margin: 1.5rem 0 3rem; }
+caption { text-align: left; color: var(--secondo); font-size: 1rem; padding-bottom: .5rem; }
+th { text-align: left; font-weight: 400; }
+thead th { color: var(--secondo); vertical-align: bottom; line-height: 1.15; }
+thead th, td { text-align: right; width: 17%; }
+td { font-size: 1.25rem; }
+tbody th, tbody td { padding: .35rem 0; border-top: 1px solid var(--riga); }
+.gruppo { color: var(--verde); font-weight: 700; padding-top: 1.1rem; border: 0; }
+.consigli { display: grid; gap: .2rem; }
+.consigli dt { font-weight: 700; font-size: 1.2rem; }
+.consigli dd { padding-bottom: 1rem; }
+.scontrino {
+  background: #fff; padding: 2.4rem 1.6rem; font: 1rem/1.45 Consolas, "Cascadia Mono", Menlo, "Courier New", monospace;
+  display: grid; gap: 1.1rem; filter: drop-shadow(0 6px 10px #0004);
+  --dente: conic-gradient(from -45deg at bottom, #0000, #000 1deg 89deg, #0000 90deg) 50% / 14px 100%;
+  mask: var(--dente);
+}
+.scontrino h2 { font: inherit; font-size: 1.15rem; color: inherit; text-align: center; padding: 0; }
+.scontrino dl { border-block: 2px dashed var(--secondo); padding-block: .8rem; }
+.scontrino dl div { display: flex; justify-content: space-between; gap: 1rem; }
+.scontrino .totale { margin-top: .6rem; font-weight: 700; font-size: 1.15rem; }
+.scontrino p { font-size: .9rem; }
+.scontrino .saluto { text-align: center; }
+
+@media (min-width: 42.01rem) { .portate section:nth-child(3) { break-before: column; } }
+@media (max-width: 60rem) {
+  .menu { padding-inline: 2.5rem; }
+  .portate { column-gap: 3rem; }
+  .tovaglietta, .due { grid-template-columns: minmax(0, 1fr); }
+  .scontrino { max-width: 24rem; justify-self: center; }
+}
+@media (max-width: 42rem) {
+  body { background-size: 40px 40px, 40px 40px, auto; }
+  main { padding: 1.25rem .75rem 2.5rem; gap: 1.5rem; }
+  .foglio, .menu { padding: 2rem 1.15rem; }
+  .menu header { justify-items: start; text-align: left; }
+  .legenda { text-align: left; margin-block: 1.75rem 2rem; }
+  .portate { columns: 1; }
+  .portate section { padding-bottom: 1.75rem; }
+  .tovaglietta { gap: 3rem; border-width: 6px; }
+  .tempi { height: 17rem; gap: 3px; }
+  .tempi li > span { font-size: .82rem; }
+  thead th { font-size: .95rem; }
+}
+@media print { body { print-color-adjust: exact; } }
+
+</style>
+</head>
+<body>
+
+<main>
+<article class="foglio menu">
+  <header>
+    <h1>Cosa rovina una cena?</h1>
+    <p class="apertura">Di solito non il prezzo. Pesano molto di più l'attesa, un piatto arrivato freddo e lo scontrino.</p>
+    <p>Una guida ai ristoranti di Verona, del litorale, di Chioggia e dell'entroterra veneziano, ricavata da 299.052 recensioni. Non dà voti ai locali: dice a che cosa fare attenzione.</p>
+  </header>
+  <p class="legenda">Il prezzo di ogni voce è il numero di recensioni negative, da 1 o 2 stelle, ogni 100 che ne parlano. La media è 13. <strong>In rosso</strong> le voci che costano almeno il doppio.</p>
+  <div class="portate">
+<section><h2>Prima di sedersi</h2><ul><li><span>Il parcheggio</span><b>7</b></li><li><span>La prenotazione</span><b>15</b></li><li><span>La fila</span><b>22</b></li></ul></section>
+<section><h2>Al tavolo</h2><ul><li><span>I bambini</span><b>19</b></li><li><span>Il rumore</span><b>21</b></li><li class=caro><span>I camerieri</span><b>31</b></li><li class=caro><span>L&#x27;attesa</span><b>34</b></li><li class=caro><span>Il bagno</span><b>34</b></li><li class=caro><span>Un ordine sbagliato</span><b>71</b></li><li class=caro><span>«Mi ha risposto che…»</span><b>73</b></li></ul></section>
+<section><h2>Dalla cucina</h2><ul><li><span>I dolci</span><b>8</b></li><li><span>Il vino</span><b>10</b></li><li><span>La carne</span><b>11</b></li><li><span>Il pesce</span><b>11</b></li><li><span>La pizza</span><b>13</b></li><li class=caro><span>Il pane</span><b>27</b></li><li class=caro><span>Il bruciato</span><b>64</b></li><li class=caro><span>Il surgelato</span><b>65</b></li><li class=caro><span>Il piatto freddo</span><b>71</b></li></ul></section>
+<section><h2>Il conto</h2><ul><li><span>Il prezzo</span><b>10</b></li><li class=caro><span>Il conto</span><b>29</b></li><li class=caro><span>Il coperto</span><b>30</b></li><li class=caro><span>Lo sconto</span><b>41</b></li><li class=caro><span>Bancomat e contanti</span><b>53</b></li><li class=caro><span>Lo scontrino</span><b>67</b></li></ul></section>
+  </div>
+</article>
+
+<article class="foglio tovaglietta">
+  <section>
+    <h2>Quanto si può aspettare</h2>
+    <p>Chi scrive di aver aspettato meno di un quarto d'ora dà un voto negativo in circa 4 casi su 10. Dai venti minuti in poi diventano circa 6, oltre l'ora e mezza 8.</p>
+    <h3>Recensioni negative su 100, per minuti di attesa (da 249 a 1.067 recensioni per colonna)</h3>
+    <ol class="tempi"><li><b style="height:38.2%"><span>38</span></b><span>1-9</span></li><li><b style="height:42.8%"><span>43</span></b><span>10-14</span></li><li><b style="height:50.4%"><span>50</span></b><span>15-19</span></li><li><b style="height:59.2%"><span>59</span></b><span>20-29</span></li><li><b style="height:56.8%"><span>57</span></b><span>30-39</span></li><li><b style="height:64.5%"><span>64</span></b><span>40-59</span></li><li><b style="height:63.2%"><span>63</span></b><span>60-89</span></li><li><b style="height:81.5%"><span>82</span></b><span>90 e più</span></li></ol>
+  </section>
+  <section>
+    <h2>Il coperto</h2>
+    <p>Quando la recensione dice quanto costava il coperto, le negative sono 14 su 100 sotto 1,50 € e 46 da 4 € in su.</p>
+    <h3>Recensioni negative su 100, per prezzo del coperto (da 59 a 441 recensioni per piatto)</h3>
+    <ol class="piatti"><li><i style="--q:13.6%"></i><b>14</b><span>Fino a 1,49 €</span></li><li><i style="--q:29.0%"></i><b>29</b><span>1,50-1,99 €</span></li><li><i style="--q:35.1%"></i><b>35</b><span>2-2,99 €</span></li><li><i style="--q:36.7%"></i><b>37</b><span>3-3,99 €</span></li><li><i style="--q:46.1%"></i><b>46</b><span>4 € e più</span></li></ol>
+  </section>
+</article>
+
+<div class="due">
+<article class="foglio">
+  <h2>Cambia da un locale all'altro?</h2>
+  <p>Nei locali più cari le recensioni negative sono meno, 9 su 100 contro 13. Ma l'attesa pesa come in quelli economici. A Chioggia pesa più che altrove.</p>
+  <table><caption>Recensioni negative su 100</caption><thead><tr><td></td><th scope="col">Media</th><th scope="col">Il prezzo</th><th scope="col">Il conto</th><th scope="col">L'attesa</th></tr></thead><tbody><tr><th class="gruppo" scope="rowgroup" colspan="5">Zona</th></tr><tr><th scope="row">Verona</th><td>11</td><td>9</td><td>24</td><td>32</td></tr><tr><th scope="row">Litorale</th><td>15</td><td>11</td><td>35</td><td>31</td></tr><tr><th scope="row">Chioggia</th><td>19</td><td>14</td><td>38</td><td>47</td></tr><tr><th scope="row">Entroterra</th><td>12</td><td>11</td><td>32</td><td>36</td></tr></tbody><tbody><tr><th class="gruppo" scope="rowgroup" colspan="5">Fascia di prezzo</th></tr><tr><th scope="row">€</th><td>13</td><td>9</td><td>35</td><td>34</td></tr><tr><th scope="row">€€ - €€€</th><td>13</td><td>10</td><td>30</td><td>34</td></tr><tr><th scope="row">€€€€</th><td>9</td><td>11</td><td>24</td><td>33</td></tr></tbody></table>
+  <h2>Prima di prenotare</h2>
+  <dl class="consigli">
+    <dt>Cerca tre indizi nelle recensioni</dt><dd>Lo scontrino, il surgelato, un piatto freddo. Quando una recensione ne parla, più di 6 volte su 10 è negativa. Che parli di prezzo, invece, dice poco.</dd>
+    <dt>Chiedi quanto c'è da aspettare</dt><dd>Sotto il quarto d'ora la maggior parte non dà un voto negativo, dai venti minuti in su invece sì.</dd>
+    <dt>Guarda il coperto sul menu</dt><dd>Dall'euro e mezzo in su le recensioni negative sono 37 su 100, più del doppio che sotto.</dd>
+    <dt>Al mare, prenota soprattutto in agosto</dt><dd>In agosto 12 recensioni su 100 parlano di attesa, in primavera e in autunno 8.</dd>
+  </dl>
+</article>
+
+<footer class="scontrino">
+  <h2>Il conto, per favore</h2>
+  <dl><div><dt>Recensioni</dt><dd>299.052</dd></div><div><dt>Ristoranti</dt><dd>2.352</dd></div><div><dt>Visite</dt><dd>2012-2021</dd></div><div><dt>Lingua</dt><dd>italiano</dd></div><div><dt>Con 1 o 2 stelle</dt><dd>38.683</dd></div><div class="totale"><dt>Negative su 100</dt><dd>12,9</dd></div></dl>
+  <p>Una recensione negativa che parla dell'attesa non dimostra che la colpa sia dell'attesa: i due fatti si presentano insieme.</p>
+  <p>Chi stronca scrive testi più lunghi, che toccano più argomenti. Le voci in rosso restano sopra la media anche a parità di lunghezza e di locale.</p>
+  <p>Gli argomenti sono riconosciuti da elenchi di parole, quindi con qualche errore.</p>
+  <p>Solo totali: niente recensioni, utenti o nomi di locali. Nessun legame con TripAdvisor.</p>
+  <p class="saluto">Documento non fiscale</p>
+</footer>
+</div>
+</main>
+</body>
+</html>

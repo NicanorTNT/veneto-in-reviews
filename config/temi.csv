@@ -1,0 +1,26 @@
+portata,voce,parole,espressione,escludi
+Prima di sedersi,Il parcheggio,parcheggio parcheggi parcheggiare,,
+Prima di sedersi,La prenotazione,prenotazione prenotato prenotare prenotate,,
+Prima di sedersi,La fila,fila coda,\bin (?:fila|coda)\b|\bfare la (?:fila|coda)\b|\bla fila\b,
+Al tavolo,I bambini,bambini bambino bambina bimbi bimbo bimba,,
+Al tavolo,Il rumore,rumoroso rumorosa rumorosi rumore caos confusione chiasso,,
+Al tavolo,Il bagno,bagno,,\b(?:il|un|dopo) bagno (?:in|al|nel) mare\b|\b(?:fare|fatto) (?:il|un) bagno\b|\bbagno ?maria\b
+Al tavolo,I camerieri,cameriere cameriera camerieri,,
+Al tavolo,L'attesa,attesa atteso attendere aspettare aspettato aspettando aspettavamo,,
+Al tavolo,Un ordine sbagliato,sbagliato sbagliata sbagliati sbagliate,"\bsbagliat[oaie] (?:l'ordin\w+|ordin\w+|la comanda|il piatto|i piatti|tavolo|pizza|la pizza)\b|\b(?:ordin\w+|comand\w|piatt[oi]|pizz[ae]|portat[ae]) (?:\w+ )?sbagliat[oaie]\b",
+Al tavolo,«Mi ha risposto che…»,risposto risposta risponde,,
+Dalla cucina,I dolci,dolce dolci dessert,,
+Dalla cucina,Il vino,vino vini,,
+Dalla cucina,La carne,carne,,
+Dalla cucina,Il pesce,pesce,,
+Dalla cucina,La pizza,pizza pizze,,
+Dalla cucina,Il pane,pane,,
+Dalla cucina,Il piatto freddo,freddo fredda freddi fredde,"\b(?:arrivat|servit|portat)[oaie] (?:\w+ )?fredd[oaie]\b|\b(?:pizz[ae]|patate|patatine|carne|gnocchi|frittura|fritto|bistecca|tagliata|polenta|spaghetti|risotto|primi|piatti|cibo|contorni|verdure|pietanze|hamburger|caffè|tutto) (?:(?:era|erano|è|sono|quasi|ormai|già|praticamente|completamente) ){0,2}fredd[oaie]\b",\b(?:piatt[oi]|caffè|spaghetti|birr[ae]) fredd[oaie]\b|\bbirr[ae]\b[^.!?]{0,40}\bfredd[ae]\b
+Dalla cucina,Il bruciato,bruciata bruciato bruciate bruciati bruciacchiata bruciacchiato,,
+Dalla cucina,Il surgelato,surgelato surgelata surgelati surgelate congelato congelata congelati congelate,,
+Il conto,Il prezzo,prezzo prezzi,,
+Il conto,Il coperto,coperto coperti,"\b(?:il|di|per il|e|del|euro|€|un|,|compreso|senza) ?coperto\b|\bcoperto (?:a|di|e|per|,|\d|€|caro|eccessivo|alto)",\bal coperto\b|\bspazio coperto\b|\bposto coperto\b
+Il conto,Il conto,conto,,"\b(?:rend\w*|ten\w*|tien\w*|res[oaie]|far\w*|fatt[oi]|dar\w*) (?:poi |ben |anche |subito |sempre )?conto\b|\b(?:per|sul|in|nessun|a) conto\b|\bconto (?:proprio|suo|mio|terzi|corrente|che|su)\b"
+Il conto,Lo sconto,sconto,,
+Il conto,Bancomat e contanti,bancomat contanti pos,,
+Il conto,Lo scontrino,scontrino scontrini,,

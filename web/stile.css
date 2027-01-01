@@ -1,0 +1,103 @@
+/* Un tavolo di trattoria: tovaglia a quadri, menu, tovaglietta e scontrino. I colori non cambiano con il tema. */
+:root {
+  color-scheme: light;
+  --carta: #fff; --inchiostro: #1b2a23; --secondo: #51625a; --verde: #0e4a33; --rosso: #b1142c; --riga: #c9d3cd;
+  font: 1.125rem/1.5 Candara, Optima, "Gill Sans Nova", "Trebuchet MS", sans-serif;
+  font-variant-numeric: lining-nums tabular-nums;
+}
+*, *::before, *::after { box-sizing: border-box; }
+body {
+  margin: 0; color: var(--inchiostro); background:
+    linear-gradient(90deg, #c4183399 50%, #0000 50%) 0 0 / 60px 60px,
+    linear-gradient(#c4183399 50%, #0000 50%) 0 0 / 60px 60px, #fff;
+}
+h1, h2, h3, p, ul, ol, dl, dd { margin: 0; padding: 0; }
+ul, ol { list-style: none; }
+h1, h2 { color: var(--verde); line-height: 1.08; text-wrap: balance; }
+h1 { font-size: clamp(2.7rem, 7.5vw, 5rem); letter-spacing: -.02em; }
+h2 { font-size: 1.85rem; }
+h3 { font-size: 1rem; font-weight: 400; color: var(--secondo); }
+main { max-width: 66rem; margin-inline: auto; padding: 3.5rem 1.5rem; display: grid; gap: 3rem; }
+.avviso { padding: .7rem 1.5rem; background: #ffd84d; color: #221900; }
+.foglio { background: var(--carta); padding: 3rem; box-shadow: 0 2px 3px #0003, 0 14px 30px #0003; }
+
+/* Il menu, piegato a metà */
+.menu { position: relative; padding: 3.75rem 4.5rem 4rem; }
+.menu header { display: grid; gap: 1rem; justify-items: center; text-align: center; }
+.menu header p { max-width: 40rem; }
+.menu .apertura { font-size: clamp(1.3rem, 2.6vw, 1.65rem); line-height: 1.3; }
+.legenda { margin: 2.5rem auto 3rem; padding-block: .9rem; border-block: 1px solid var(--verde); max-width: 52rem; text-align: center; }
+.legenda strong { color: var(--rosso); }
+.portate { columns: 2; column-gap: 6rem; }
+.portate section { break-inside: avoid; padding-bottom: 2.25rem; }
+.portate h2 { padding-bottom: .5rem; }
+.portate li { display: flex; align-items: baseline; font-size: 1.25rem; line-height: 1.75; }
+.portate li::before { content: ""; order: 1; flex: 1; margin-inline: .5rem; border-bottom: 2px dotted var(--secondo); }
+.portate b { order: 2; font-weight: 400; }
+.portate .caro b { color: var(--rosso); font-weight: 700; }
+
+/* La tovaglietta */
+.tovaglietta { display: grid; grid-template-columns: 1.25fr 1fr; gap: 4rem; border: 10px solid var(--verde); }
+.tovaglietta section { display: grid; grid-template-rows: auto auto auto 1fr; gap: .8rem; }
+.tovaglietta h3 { padding-top: .6rem; }
+.tempi { display: grid; grid-template-columns: repeat(8, 1fr); gap: 5px; height: 21rem; grid-auto-rows: 100%; padding-top: 1.8rem; }
+.tempi li { display: grid; grid-template-rows: minmax(0, 1fr) 3rem; }
+.tempi b { align-self: end; background: var(--rosso); position: relative; font-weight: 400; }
+.tempi b span { position: absolute; inset: auto 0 100%; text-align: center; font-size: 1.3rem; }
+.tempi li > span { text-align: center; line-height: 1.15; padding-top: .4rem; }
+.piatti { display: grid; gap: .55rem; align-content: space-between; }
+.piatti li { display: grid; grid-template-columns: 4.1rem 2.6rem 1fr; align-items: center; gap: 1rem; }
+.piatti i {
+  aspect-ratio: 1; border-radius: 50%; border: 7px solid #fff; outline: 1px solid var(--secondo);
+  background: conic-gradient(var(--rosso) var(--q), #e4ebe7 0);
+}
+.piatti b { font-weight: 400; font-size: 1.7rem; text-align: right; }
+
+/* Tabella, consigli e scontrino */
+.due { display: grid; grid-template-columns: minmax(0, 1fr) 20rem; gap: 3rem; align-items: start; }
+.due h2 { padding-bottom: .8rem; }
+table { width: 100%; border-collapse: collapse; margin: 1.5rem 0 3rem; }
+caption { text-align: left; color: var(--secondo); font-size: 1rem; padding-bottom: .5rem; }
+th { text-align: left; font-weight: 400; }
+thead th { color: var(--secondo); vertical-align: bottom; line-height: 1.15; }
+thead th, td { text-align: right; width: 17%; }
+td { font-size: 1.25rem; }
+tbody th, tbody td { padding: .35rem 0; border-top: 1px solid var(--riga); }
+.gruppo { color: var(--verde); font-weight: 700; padding-top: 1.1rem; border: 0; }
+.consigli { display: grid; gap: .2rem; }
+.consigli dt { font-weight: 700; font-size: 1.2rem; }
+.consigli dd { padding-bottom: 1rem; }
+.scontrino {
+  background: #fff; padding: 2.4rem 1.6rem; font: 1rem/1.45 Consolas, "Cascadia Mono", Menlo, "Courier New", monospace;
+  display: grid; gap: 1.1rem; filter: drop-shadow(0 6px 10px #0004);
+  --dente: conic-gradient(from -45deg at bottom, #0000, #000 1deg 89deg, #0000 90deg) 50% / 14px 100%;
+  mask: var(--dente);
+}
+.scontrino h2 { font: inherit; font-size: 1.15rem; color: inherit; text-align: center; padding: 0; }
+.scontrino dl { border-block: 2px dashed var(--secondo); padding-block: .8rem; }
+.scontrino dl div { display: flex; justify-content: space-between; gap: 1rem; }
+.scontrino .totale { margin-top: .6rem; font-weight: 700; font-size: 1.15rem; }
+.scontrino p { font-size: .9rem; }
+.scontrino .saluto { text-align: center; }
+
+@media (min-width: 42.01rem) { .portate section:nth-child(3) { break-before: column; } }
+@media (max-width: 60rem) {
+  .menu { padding-inline: 2.5rem; }
+  .portate { column-gap: 3rem; }
+  .tovaglietta, .due { grid-template-columns: minmax(0, 1fr); }
+  .scontrino { max-width: 24rem; justify-self: center; }
+}
+@media (max-width: 42rem) {
+  body { background-size: 40px 40px, 40px 40px, auto; }
+  main { padding: 1.25rem .75rem 2.5rem; gap: 1.5rem; }
+  .foglio, .menu { padding: 2rem 1.15rem; }
+  .menu header { justify-items: start; text-align: left; }
+  .legenda { text-align: left; margin-block: 1.75rem 2rem; }
+  .portate { columns: 1; }
+  .portate section { padding-bottom: 1.75rem; }
+  .tovaglietta { gap: 3rem; border-width: 6px; }
+  .tempi { height: 17rem; gap: 3px; }
+  .tempi li > span { font-size: .82rem; }
+  thead th { font-size: .95rem; }
+}
+@media print { body { print-color-adjust: exact; } }

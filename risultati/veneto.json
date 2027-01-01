@@ -1,0 +1,413 @@
+{
+ "recensioni": 299052,
+ "ristoranti": 2352,
+ "negative": 38683,
+ "media": 12.9,
+ "caratteri": [
+  435,
+  305
+ ],
+ "voci": [
+  {
+   "portata": "Prima di sedersi",
+   "voce": "Il parcheggio",
+   "recensioni": 4726,
+   "negative": 7.0,
+   "stessa_lunghezza": 16.6,
+   "stesso_locale": 14.4,
+   "fino_2016": 6.0,
+   "dal_2017": 7.9,
+   "tra_le_negative": 0.9
+  },
+  {
+   "portata": "Prima di sedersi",
+   "voce": "La prenotazione",
+   "recensioni": 19559,
+   "negative": 14.6,
+   "stessa_lunghezza": 17.3,
+   "stesso_locale": 11.1,
+   "fino_2016": 11.6,
+   "dal_2017": 17.1,
+   "tra_le_negative": 7.4
+  },
+  {
+   "portata": "Prima di sedersi",
+   "voce": "La fila",
+   "recensioni": 1327,
+   "negative": 22.0,
+   "stessa_lunghezza": 17.0,
+   "stesso_locale": 15.0,
+   "fino_2016": 15.2,
+   "dal_2017": 28.0,
+   "tra_le_negative": 0.8
+  },
+  {
+   "portata": "Al tavolo",
+   "voce": "I bambini",
+   "recensioni": 8919,
+   "negative": 19.3,
+   "stessa_lunghezza": 16.6,
+   "stesso_locale": 15.5,
+   "fino_2016": 17.0,
+   "dal_2017": 21.1,
+   "tra_le_negative": 4.5
+  },
+  {
+   "portata": "Al tavolo",
+   "voce": "Il rumore",
+   "recensioni": 4139,
+   "negative": 20.8,
+   "stessa_lunghezza": 17.3,
+   "stesso_locale": 14.1,
+   "fino_2016": 17.6,
+   "dal_2017": 23.7,
+   "tra_le_negative": 2.2
+  },
+  {
+   "portata": "Al tavolo",
+   "voce": "Il bagno",
+   "recensioni": 2225,
+   "negative": 33.8,
+   "stessa_lunghezza": 18.4,
+   "stesso_locale": 17.7,
+   "fino_2016": 28.0,
+   "dal_2017": 38.3,
+   "tra_le_negative": 1.9
+  },
+  {
+   "portata": "Al tavolo",
+   "voce": "I camerieri",
+   "recensioni": 30949,
+   "negative": 30.7,
+   "stessa_lunghezza": 17.8,
+   "stesso_locale": 15.7,
+   "fino_2016": 27.2,
+   "dal_2017": 33.0,
+   "tra_le_negative": 24.5
+  },
+  {
+   "portata": "Al tavolo",
+   "voce": "L'attesa",
+   "recensioni": 21349,
+   "negative": 33.7,
+   "stessa_lunghezza": 17.5,
+   "stesso_locale": 16.2,
+   "fino_2016": 27.5,
+   "dal_2017": 38.4,
+   "tra_le_negative": 18.6
+  },
+  {
+   "portata": "Al tavolo",
+   "voce": "Un ordine sbagliato",
+   "recensioni": 316,
+   "negative": 71.2,
+   "stessa_lunghezza": 18.0,
+   "stesso_locale": 21.6,
+   "fino_2016": 65.4,
+   "dal_2017": 74.1,
+   "tra_le_negative": 0.6
+  },
+  {
+   "portata": "Al tavolo",
+   "voce": "«Mi ha risposto che…»",
+   "recensioni": 3721,
+   "negative": 73.0,
+   "stessa_lunghezza": 23.7,
+   "stesso_locale": 19.5,
+   "fino_2016": 67.8,
+   "dal_2017": 75.9,
+   "tra_le_negative": 7.0
+  },
+  {
+   "portata": "Dalla cucina",
+   "voce": "I dolci",
+   "recensioni": 36550,
+   "negative": 8.4,
+   "stessa_lunghezza": 16.8,
+   "stesso_locale": 10.8,
+   "fino_2016": 7.3,
+   "dal_2017": 9.4,
+   "tra_le_negative": 8.0
+  },
+  {
+   "portata": "Dalla cucina",
+   "voce": "Il vino",
+   "recensioni": 42202,
+   "negative": 9.5,
+   "stessa_lunghezza": 16.2,
+   "stesso_locale": 10.0,
+   "fino_2016": 8.4,
+   "dal_2017": 10.4,
+   "tra_le_negative": 10.3
+  },
+  {
+   "portata": "Dalla cucina",
+   "voce": "La carne",
+   "recensioni": 23072,
+   "negative": 10.6,
+   "stessa_lunghezza": 15.6,
+   "stesso_locale": 11.5,
+   "fino_2016": 9.1,
+   "dal_2017": 11.8,
+   "tra_le_negative": 6.3
+  },
+  {
+   "portata": "Dalla cucina",
+   "voce": "Il pesce",
+   "recensioni": 48924,
+   "negative": 10.9,
+   "stessa_lunghezza": 14.6,
+   "stesso_locale": 13.8,
+   "fino_2016": 9.4,
+   "dal_2017": 12.2,
+   "tra_le_negative": 13.8
+  },
+  {
+   "portata": "Dalla cucina",
+   "voce": "La pizza",
+   "recensioni": 60359,
+   "negative": 13.3,
+   "stessa_lunghezza": 12.9,
+   "stesso_locale": 14.3,
+   "fino_2016": 11.8,
+   "dal_2017": 14.6,
+   "tra_le_negative": 20.7
+  },
+  {
+   "portata": "Dalla cucina",
+   "voce": "Il pane",
+   "recensioni": 6133,
+   "negative": 27.3,
+   "stessa_lunghezza": 19.7,
+   "stesso_locale": 13.1,
+   "fino_2016": 23.1,
+   "dal_2017": 30.3,
+   "tra_le_negative": 4.3
+  },
+  {
+   "portata": "Dalla cucina",
+   "voce": "Il piatto freddo",
+   "recensioni": 819,
+   "negative": 70.6,
+   "stessa_lunghezza": 17.2,
+   "stesso_locale": 21.2,
+   "fino_2016": 60.9,
+   "dal_2017": 75.4,
+   "tra_le_negative": 1.5
+  },
+  {
+   "portata": "Dalla cucina",
+   "voce": "Il bruciato",
+   "recensioni": 1487,
+   "negative": 63.8,
+   "stessa_lunghezza": 18.3,
+   "stesso_locale": 19.1,
+   "fino_2016": 55.0,
+   "dal_2017": 69.8,
+   "tra_le_negative": 2.5
+  },
+  {
+   "portata": "Dalla cucina",
+   "voce": "Il surgelato",
+   "recensioni": 2722,
+   "negative": 64.8,
+   "stessa_lunghezza": 18.1,
+   "stesso_locale": 22.2,
+   "fino_2016": 60.0,
+   "dal_2017": 68.6,
+   "tra_le_negative": 4.6
+  },
+  {
+   "portata": "Il conto",
+   "voce": "Il prezzo",
+   "recensioni": 102971,
+   "negative": 10.1,
+   "stessa_lunghezza": 13.9,
+   "stesso_locale": 12.6,
+   "fino_2016": 8.6,
+   "dal_2017": 11.3,
+   "tra_le_negative": 26.8
+  },
+  {
+   "portata": "Il conto",
+   "voce": "Il coperto",
+   "recensioni": 2943,
+   "negative": 30.0,
+   "stessa_lunghezza": 19.2,
+   "stesso_locale": 15.9,
+   "fino_2016": 25.2,
+   "dal_2017": 33.6,
+   "tra_le_negative": 2.3
+  },
+  {
+   "portata": "Il conto",
+   "voce": "Il conto",
+   "recensioni": 15431,
+   "negative": 29.3,
+   "stessa_lunghezza": 18.8,
+   "stesso_locale": 13.7,
+   "fino_2016": 26.8,
+   "dal_2017": 30.7,
+   "tra_le_negative": 11.7
+  },
+  {
+   "portata": "Il conto",
+   "voce": "Lo sconto",
+   "recensioni": 1425,
+   "negative": 40.9,
+   "stessa_lunghezza": 20.5,
+   "stesso_locale": 15.6,
+   "fino_2016": 35.0,
+   "dal_2017": 43.8,
+   "tra_le_negative": 1.5
+  },
+  {
+   "portata": "Il conto",
+   "voce": "Bancomat e contanti",
+   "recensioni": 518,
+   "negative": 53.3,
+   "stessa_lunghezza": 20.8,
+   "stesso_locale": 19.1,
+   "fino_2016": 44.3,
+   "dal_2017": 57.9,
+   "tra_le_negative": 0.7
+  },
+  {
+   "portata": "Il conto",
+   "voce": "Lo scontrino",
+   "recensioni": 1314,
+   "negative": 67.3,
+   "stessa_lunghezza": 20.7,
+   "stesso_locale": 22.5,
+   "fino_2016": 63.1,
+   "dal_2017": 69.2,
+   "tra_le_negative": 2.3
+  }
+ ],
+ "attese": [
+  [
+   "1-9",
+   249,
+   38.2
+  ],
+  [
+   "10-14",
+   479,
+   42.8
+  ],
+  [
+   "15-19",
+   530,
+   50.4
+  ],
+  [
+   "20-29",
+   708,
+   59.2
+  ],
+  [
+   "30-39",
+   1067,
+   56.8
+  ],
+  [
+   "40-59",
+   961,
+   64.5
+  ],
+  [
+   "60-89",
+   1001,
+   63.2
+  ],
+  [
+   "90 e più",
+   394,
+   81.5
+  ]
+ ],
+ "coperti": [
+  [
+   "Fino a 1,49 €",
+   59,
+   13.6
+  ],
+  [
+   "1,50-1,99 €",
+   100,
+   29.0
+  ],
+  [
+   "2-2,99 €",
+   441,
+   35.1
+  ],
+  [
+   "3-3,99 €",
+   221,
+   36.7
+  ],
+  [
+   "4 € e più",
+   167,
+   46.1
+  ]
+ ],
+ "zone": {
+  "Verona": {
+   "recensioni": 161530,
+   "Media": 11.4,
+   "Il prezzo": 8.8,
+   "Il conto": 24.1,
+   "L'attesa": 31.6
+  },
+  "Litorale": {
+   "recensioni": 73768,
+   "Media": 14.6,
+   "Il prezzo": 10.9,
+   "Il conto": 35.0,
+   "L'attesa": 31.1
+  },
+  "Chioggia": {
+   "recensioni": 27455,
+   "Media": 18.6,
+   "Il prezzo": 14.2,
+   "Il conto": 38.2,
+   "L'attesa": 47.4
+  },
+  "Entroterra": {
+   "recensioni": 36299,
+   "Media": 12.2,
+   "Il prezzo": 11.0,
+   "Il conto": 32.1,
+   "L'attesa": 35.9
+  }
+ },
+ "fasce": {
+  "€": {
+   "recensioni": 38414,
+   "Media": 13.0,
+   "Il prezzo": 8.7,
+   "Il conto": 34.7,
+   "L'attesa": 34.3
+  },
+  "€€ - €€€": {
+   "recensioni": 237607,
+   "Media": 13.2,
+   "Il prezzo": 10.2,
+   "Il conto": 29.6,
+   "L'attesa": 33.6
+  },
+  "€€€€": {
+   "recensioni": 16413,
+   "Media": 8.9,
+   "Il prezzo": 10.7,
+   "Il conto": 24.2,
+   "L'attesa": 32.7
+  }
+ },
+ "attesa_sul_litorale": [
+  12.0,
+  8.0
+ ]
+}
