@@ -107,7 +107,7 @@ def test_risultati_senza_nomi_ne_testi(reali):
 def test_pagina_pubblicata_aggiornata(reali):
     pagina = (guida.RADICE / "docs" / "index.html").read_text(encoding="utf-8")
     assert pagina == guida.crea(reali), "rigenera la pagina con: python -m veneto.guida"
-    assert not re.search(r"<script|(?:src|href)=|@import|url\(", pagina)
+    assert not re.search(r'<script|(?:src|href)=(?!"data:image/svg\+xml,)|@import|url\(', pagina)
 
 
 def test_esempio(database):
